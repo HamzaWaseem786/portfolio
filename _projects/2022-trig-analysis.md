@@ -455,6 +455,8 @@ The following table compares the calculated R-1234yf performance with the suppli
 
 ## Percentage Changes
 
+![Effects of changing refrigerants]({{ '/assets/images/Thermodynamics%20Portfolio%20Project_5.jpeg' | relative_url }})
+
 Percentage change is calculated using:
 
 \[
@@ -610,6 +612,7 @@ x=\frac{h-h_f}{h_g-h_f}
 \]
 
 ---
+
 
 # 7. Conclusions
 
