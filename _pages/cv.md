@@ -5,53 +5,27 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/CV.pdf" | relative_url }})
 
 
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Currently studying mechanical engineering and looking to work in aerospace/automotive fields.
 
 ---
 
 ## Education
 - **Cornell University**  
   *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  Graduation: December, 2028
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
-
----
-
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
-
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
+- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS, Autodesk Inventor
+- **Programming:** Python, MATLAB, G-Code 
+- **Tools:** 3D Printing, Laser Cutting, Lathe/Mill, 3-axis CNC
 
 ---
 

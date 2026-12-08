@@ -5,8 +5,6 @@ description: Thermodynamic analysis of a vapor-compression refrigeration cycle a
 technologies:
   - Thermodynamics
   - Refrigeration Systems
-  - MATLAB
-  - Python
 featured: true
 image: /assets/images/Graph_1.jpeg
 imagealt: Vapor-compression refrigeration cycle and refrigerant property analysis
@@ -45,50 +43,7 @@ The analysis involved determining refrigerant properties, calculating thermodyna
 
 # 1. R-1234yf Operating Pressure Calculations
 
-Using the supplied R-1234yf saturated-temperature property table:
-
-### Evaporator Pressure
-
-At 5°C:
-
-\[
-P_1=P_4=P_{sat}=3.73075\text{ bar}
-\]
-
-### Condenser Pressure
-
-At 50°C:
-
-\[
-P_2=P_3=P_{sat}=13.023\text{ bar}
-\]
-
-### Compressor Pressure Ratio
-
-\[
-r_p=\frac{P_2}{P_1}
-\]
-
-\[
-r_p=\frac{13.023}{3.73075}
-\]
-
-\[
-\boxed{r_p=3.49072}
-\]
-
-Comparison with R-134a:
-
-\[
-\%\Delta r_p=
-\frac{3.49072-3.64}{3.64}(100)
-\]
-
-\[
-\boxed{\%\Delta r_p=-4.10\%}
-\]
-
-The R-1234yf system operates at a slightly lower compressor pressure ratio.
+image: /assets/images/Thermodynamics Portfolio Project_1.jpeg
 
 ---
 
