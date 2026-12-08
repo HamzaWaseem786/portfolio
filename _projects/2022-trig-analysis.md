@@ -20,6 +20,7 @@ The analysis involved determining refrigerant properties, calculating thermodyna
 
 ### Design Requirements
 
+```text
 | Parameter | Specified Value |
 |:---|---:|
 | Evaporator cooling capacity | 6.50 kW |
@@ -29,6 +30,7 @@ The analysis involved determining refrigerant properties, calculating thermodyna
 | Compressor inlet superheat | 0 K |
 | Condenser outlet subcooling | 0 K |
 | Expansion valve | Isenthalpic |
+```
 
 ### System Assumptions
 
@@ -43,16 +45,23 @@ The analysis involved determining refrigerant properties, calculating thermodyna
 
 # 1. R-1234yf Operating Pressure Calculations
 
+![Operating pressure calculations]({{ '/assets/images/Thermodynamics%20Portfolio%20Project_1.jpeg' | relative_url }})
+
+
 image: /assets/images/Thermodynamics Portfolio Project_1.jpeg
 
 ---
 
 # 2. R-1234yf Thermodynamic State Calculations
 
+![Thermodynamic state calculations]({{ '/assets/images/Thermodynamics%20Portfolio%20Project_2.jpeg' | relative_url }})
+
+
 ## Saturated Property Table
 
 The following properties were extracted from the supplied R-1234yf temperature table.
 
+```text
 | Property | 5°C | 50°C |
 |:---|---:|---:|
 | Saturation pressure (bar) | 3.73075 | 13.023 |
@@ -62,6 +71,7 @@ The following properties were extracted from the supplied R-1234yf temperature t
 | Saturated vapor entropy, sg (kJ/kg·K) | 1.5987 | 1.6092 |
 | Saturated liquid volume, vf (m³/kg) | 0.00086178 | 0.00100969 |
 | Saturated vapor volume, vg (m³/kg) | 0.048235 | 0.01318 |
+```
 
 ## State 1: Saturated Vapor at 5°C
 
@@ -175,10 +185,12 @@ Since the actual discharge enthalpy exceeds the saturated vapor enthalpy at the 
 
 Using the 13-bar superheated-vapor table:
 
+```text
 | Temperature (°C) | Enthalpy (kJ/kg) |
 |:---|---:|
 | 50 | 392.0 |
 | 55 | 398.3 |
+```
 
 Linear interpolation:
 
@@ -291,6 +303,7 @@ v_4=0.00086178+0.39585(0.048235-0.00086178)
 
 ## Complete R-1234yf State Table
 
+```text
 | State | Description | P (bar) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
 |:---:|:---|---:|---:|---:|---:|---:|
 | 1 | Saturated vapor | 3.73075 | 5.00 | 366.520 | 1.5987 | 0.048235 |
@@ -298,12 +311,16 @@ v_4=0.00086178+0.39585(0.048235-0.00086178)
 | 2 | Superheated vapor | 13.023 | 53.13 | 395.943 | 1.6215 | 0.013576 |
 | 3 | Saturated liquid | 13.023 | 50.00 | 269.850 | 1.2312 | 0.00100969 |
 | 4 | Two-phase mixture | 3.73075 | — | 269.850 | 1.2511 | 0.019614 |
+```
 
 *State 2s is a saturated mixture at the condenser pressure. Its temperature is the saturation temperature. The 13-bar superheated table is used for state 2, with pressure approximated by the nearest tabulated pressure.*
 
 ---
 
 # 3. R-1234yf System Performance Calculations
+
+![System performance calculations]({{ '/assets/images/Thermodynamics%20Portfolio%20Project_3.jpeg' | relative_url }})
+
 
 ### 3.1 Refrigeration Effect
 
@@ -401,6 +418,7 @@ Converting to m³/h:
 
 ## R-1234yf Performance Summary
 
+```text
 | Performance Parameter | R-1234yf Result |
 |:---|---:|
 | Refrigeration effect (kJ/kg) | 96.67 |
@@ -409,13 +427,18 @@ Converting to m³/h:
 | Cooling COP | 3.2855 |
 | Condenser heat rejection (kW) | 8.4784 |
 | Compressor inlet volume flow (m³/h) | 11.6758 |
+```
 
 ---
 
 # 4. R-134a and R-1234yf Performance Comparison
 
+![Refrigerant performance comparison]({{ '/assets/images/Thermodynamics%20Portfolio%20Project_4.jpeg' | relative_url }})
+
+
 The following table compares the calculated R-1234yf performance with the supplied R-134a baseline.
 
+```text
 | Performance Parameter | R-134a | R-1234yf |
 |:---|---:|---:|
 | Evaporator pressure (bar abs) | 3.626 | 3.73075 |
@@ -428,6 +451,7 @@ The following table compares the calculated R-1234yf performance with the suppli
 | Cooling COP | 3.63 | 3.2855 |
 | Condenser heat rejection (kW) | 8.29 | 8.4784 |
 | Compressor inlet volume flow (m³/h) | 10.19 | 11.6758 |
+```
 
 ## Percentage Changes
 
@@ -439,6 +463,7 @@ Percentage change is calculated using:
 {\text{Original Value}}\times100
 \]
 
+```text
 | Parameter | Percentage Change |
 |:---|---:|
 | Refrigerant mass flow rate | +33.65% |
@@ -450,6 +475,7 @@ Percentage change is calculated using:
 | Evaporator pressure | +2.89% |
 | Condenser pressure | -1.26% |
 | Compressor pressure ratio | -4.10% |
+```
 
 ## Compressor Displacement Comparison
 
