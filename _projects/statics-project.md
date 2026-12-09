@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Pedestrian Bridge Truss Design
-description: Development and verification of a lightweight planar truss for a pedestrian bridge.
+description: Design and verification of a lightweight planar truss for a pedestrian bridge.
 technologies:
   - Statics
   - Truss Analysis
@@ -11,52 +11,30 @@ featured: false
 
 # Pedestrian Bridge Truss Design
 
-## Project Overview
-This project documents the design of a lightweight pedestrian bridge truss for the ENGRD 2020 Fall 2026 portfolio problem. The work will compare design iterations and justify a final truss design against the assignment requirements.
+## Design goal
+A lightweight bridge truss, designed and checked from first sketch to final mass.
 
-## Design Requirements
-- Bridge span: 12 m
-- Truss height: 2.0-3.0 m
-- Bridge width: 2.0 m
-- Total vertical pedestrian load: 30 kN, distributed symmetrically to the two longitudinal trusses
-- Minimum factor of safety: 2.0
-- Maximum vertical deflection: 25 mm
-- Supports: pin and roller
-- Planar, rigid, symmetrical, pin-jointed truss made of straight members
-- Include member self-weight in the final design verification
+## 1. Concept and geometry
+<figure><img src="{{ '/assets/images/Executive%20Summary.png' | relative_url }}" alt="Project goals and executive summary"><figcaption>Design objectives.</figcaption></figure>
 
-## System Assumptions
-The design will use the idealized planar, pin-jointed truss model specified in the brief. Final assumptions about load distribution, member behavior, material properties, and connection details will be documented with the analysis.
+<figure><img src="{{ '/assets/images/Initial%20Sketch%20%2B%20Dimensioned%20Drawing1.jpeg' | relative_url }}" alt="Initial truss sketch and dimensioned drawing"><figcaption>Initial concept and dimensions.</figcaption></figure>
 
-## Executive Summary and Design Objectives
-_To be completed after the design and verification are finalized._
+<figure><img src="{{ '/assets/images/Dimensioned%20Drawings%20Part%202.jpeg' | relative_url }}" alt="Refined dimensions, tube section, and material properties"><figcaption>Refined geometry and 7075-T6 aluminum properties.</figcaption></figure>
 
-## Initial Sketches and Proposed Truss Geometry
-_Add initial concepts, sketches, and the rationale for the selected truss configuration._
+## 2. Loads and member forces
+<figure><img src="{{ '/assets/images/FreeBodyDiagrams1.jpeg' | relative_url }}" alt="Free-body diagrams for the bridge truss"><figcaption>Structure and joint free-body diagrams.</figcaption></figure>
 
-## Dimensioned Engineering Drawing
-_Add a dimensioned drawing of the proposed truss and bridge geometry._
+<figure><img src="{{ '/assets/images/Final%20Free%20Body%20Diagram%20and%20Member%20Forces.jpeg' | relative_url }}" alt="Final free-body diagram and calculated member forces"><figcaption>Final loading and member-force analysis.</figcaption></figure>
 
-## Free-Body Diagrams
-_Add free-body diagrams for the complete structure and relevant joints or sections._
+## 3. Strength and deflection checks
+<figure><img src="{{ '/assets/images/Stress%20analysis1.jpeg' | relative_url }}" alt="Yielding, buckling, and deflection analysis"><figcaption>Yielding, buckling, and displacement checks.</figcaption></figure>
 
-## Complete Member-Force Analysis
-_Document the reactions, analysis method, member forces, and governing load cases._
+<figure><img src="{{ '/assets/images/Stress%20Analysis2.jpeg' | relative_url }}" alt="Virtual-work deflection calculation"><figcaption>Predicted joint deflection: 2.54 mm (limit: 25 mm).</figcaption></figure>
 
-## Material and Cross-Section Selection Justification with Stress Analysis
-_Compare candidate materials and member cross-sections; document allowable stresses, calculated stresses, and factors of safety._
+## 4. Weight and final design
+<figure><img src="{{ '/assets/images/Weight%20Calcs.jpeg' | relative_url }}" alt="Member-weight calculations and load distribution"><figcaption>Member weights included in the joint loads.</figcaption></figure>
 
-## Vertical Deflection Calculation
-_Document the deflection method and results, including the unit-load method if used, and compare with the 25 mm limit._
+<figure><img src="{{ '/assets/images/Final%20Mass%20and%20Final%20Drawing.jpeg' | relative_url }}" alt="Final bridge drawing and mass calculation"><figcaption>Final calculated mass: 185.49 kg.</figcaption></figure>
 
-## Total Structural Mass Calculation
-_Calculate the mass of the final design, including the truss members._
-
-## Comparison of Design Iterations
-_Compare the geometry, member sizing, mass, deflection, and safety of the design iterations._
-
-## Final Design Drawing and Engineering Recommendations
-_Add the final design drawing and recommendations, including any limitations or implementation considerations._
-
-## AI Disclosure
-AI assistance was used to create this initial outline from the assignment brief. Keep the required supporting documentation of prompts, outputs, iterations, and verification for any AI use, and document any additional AI assistance used while completing the project._
+## AI disclosure
+AI was used to help organize and edit this portfolio page. The calculations and engineering work shown are mine.
