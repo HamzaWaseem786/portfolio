@@ -7,6 +7,8 @@ technologies:
   - Truss Analysis
   - Structural Design
 featured: false
+image: /assets/images/Initial%20Sketch%20%2B%20Dimensioned%20Drawing1.jpeg
+imagealt: Initial sketch and dimensioned drawing
 ---
 
 # Pedestrian Bridge Truss Design
@@ -31,10 +33,15 @@ A lightweight bridge truss, designed and checked from first sketch to final mass
 
 <figure><img src="{{ '/assets/images/Stress%20Analysis2.jpeg' | relative_url }}" alt="Virtual-work deflection calculation"><figcaption>Predicted joint deflection: 2.54 mm (limit: 25 mm).</figcaption></figure>
 
+## Testing
+[MATLAB truss analysis (PDF)]({{ '/assets/images/StaticsTrusses.pdf' | relative_url }})
+
+PDF formatting is imperfect; pasting the code into the MATLAB browser version works well.
+
 ## 4. Weight and final design
 <figure><img src="{{ '/assets/images/Weight%20Calcs.jpeg' | relative_url }}" alt="Member-weight calculations and load distribution"><figcaption>Member weights included in the joint loads.</figcaption></figure>
 
-<figure><img src="{{ '/assets/images/Final%20Mass%20and%20Final%20Drawing.jpeg' | relative_url }}" alt="Final bridge drawing and mass calculation"><figcaption>Final calculated mass: 185.49 kg.</figcaption></figure>
+<figure><img src="{{ '/assets/images/Final%20Mass%20and%20Final%20Drawing.jpeg' | relative_url }}" alt="Final bridge drawing and mass calculation"><figcaption>Final calculated mass: 185.92 kg.</figcaption></figure>
 
 ## AI disclosure
-AI was used to help organize and edit this portfolio page. The calculations and engineering work shown are mine.
+AI was used to help organize and edit this portfolio page. The calculations and engineering work shown are mine. The prompt I used was "How can I add the images I've uploaded to github to this statics page". It originally returned a question asking about the filepath for an image as an example and then I used the command it provided after to the place my work images straight into this file. 
