@@ -501,3 +501,24 @@ main {
     animation: none !important;
   }
 }
+
+// Embedded CV PDF
+.cv-preview {
+  display: block;
+  width: 100%;
+  height: clamp(480px, 80vh, 1100px);
+  border: 1px solid #d6dce5;
+  border-radius: 8px;
+}
+
+.cv-preview-note {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .cv-preview {
+    height: 70vh;
+    min-height: 360px;
+  }
+}

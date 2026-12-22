@@ -5,7 +5,15 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }})
+<p class="cv-actions">
+  <a href="{{ '/assets/CV.pdf' | relative_url }}" download="Hamza-Waseem-CV.pdf">Download my CV</a>
+  <span aria-hidden="true"> · </span>
+  <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
+</p>
+
+<iframe class="cv-preview" src="{{ '/assets/CV.pdf' | relative_url }}" title="Hamza Waseem CV PDF"></iframe>
+
+<p class="cv-preview-note">If the preview does not display, use the links above to open or download the PDF.</p>
 
 
 ---
