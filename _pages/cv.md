@@ -11,12 +11,14 @@ permalink: /cv/
   <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
 </p>
 
-<img class="cv-preview" style="display: block; width: auto; height: auto; max-width: 100%; max-height: max(200px, calc(100vh - 240px)); max-height: max(200px, calc(100dvh - var(--cv-offset, 240px))); margin: 1rem auto;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
+<img class="cv-preview" style="display: block; width: auto; height: auto; max-width: 100%; max-height: min(50vh, 400px); max-height: min(50dvh, 400px); margin: 1rem auto;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
 
 
 
 
----
+
+<details markdown="1">
+<summary>Additional CV details</summary>
 
 ## Objective
 Currently studying mechanical engineering and looking to work in aerospace/automotive fields.
@@ -40,3 +42,5 @@ Currently studying mechanical engineering and looking to work in aerospace/autom
 ## References
 Available upon request.
 
+
+</details>
