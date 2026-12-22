@@ -9,7 +9,10 @@ layout: default
   <!-- One card per file in the _projects folder, newest first. -->
   <div class="project-gallery">
     {% assign newest = site.projects | reverse %}
-    {% for project in newest %}
+    {% assign imported = newest | where_exp: "p", "p.import_order != nil" | sort: "import_order" %}
+    {% assign existing = newest | where_exp: "p", "p.import_order == nil" %}
+    {% assign ordered = imported | concat: existing %}
+    {% for project in ordered %}
       {% include project-card.html project=project %}
     {% endfor %}
   </div>
