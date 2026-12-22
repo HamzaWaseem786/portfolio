@@ -504,14 +504,13 @@ main {
 
 // Embedded CV PDF
 .cv-preview {
+  --cv-offset: 240px;
   display: block;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(1100px, 96vw);
-  max-width: none;
+  width: auto;
   height: auto;
-  margin: 1.25rem 0;
+  max-width: 100%;
+  max-height: max(200px, calc(100dvh - var(--cv-offset)));
+  margin: 1rem auto;
   border: 1px solid #d6dce5;
   border-radius: 8px;
 }
@@ -522,3 +521,7 @@ main {
 }
 
 
+
+@media (max-width: 576px) {
+  .cv-preview { --cv-offset: 260px; }
+}
