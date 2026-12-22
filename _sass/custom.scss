@@ -437,8 +437,8 @@ main {
 // ---------------------------------------------------------------------------
 
 .cv {
-  width: min(#{$measure-cv}, 92vw);
-  max-width: 100%;
+  width: 100%;
+  max-width: 900px;
   margin-inline: auto;
 }
 
@@ -511,11 +511,10 @@ main {
 .cv-preview {
   display: inline-block;
   float: none;
-  width: min(100%, 65.682vh);
-  width: min(100%, 65.682dvh);
+  width: 100%;
+  max-width: 900px;
   height: auto;
-  max-height: 85vh;
-  max-height: 85dvh;
+  max-height: none;
   vertical-align: top;
   margin: 1rem 0;
   border: 1px solid #d6dce5;

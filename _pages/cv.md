@@ -12,7 +12,7 @@ permalink: /cv/
 </p>
 
 <div class="cv-preview-wrap" style="display: block; width: 100%; text-align: center;">
-<img class="cv-preview" style="display: inline-block; float: none; width: min(100%, 65.682vh); width: min(100%, 65.682dvh); height: auto; max-height: 85vh; max-height: 85dvh; vertical-align: top; margin: 1rem 0;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
+<img class="cv-preview" style="display: inline-block; float: none; width: 100%; max-width: 900px; height: auto; max-height: none; vertical-align: top; margin: 1rem 0;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
 </div>
 
 
