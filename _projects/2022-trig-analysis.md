@@ -5,7 +5,7 @@ description: Thermodynamic analysis of a vapor-compression refrigeration cycle a
 technologies:
   - Thermodynamics
   - Refrigeration Systems
-featured: true
+featured: false
 image: /assets/images/Graph_1.jpeg
 imagealt: Vapor-compression refrigeration cycle and refrigerant property analysis
 ---

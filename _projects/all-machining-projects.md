@@ -4,7 +4,7 @@ title: "All Machining Projects"
 description: "A collection of machined components, including rear spindles, a rack-and-pinion component, and an upright."
 image: /assets/images/aluminumspindle.webp
 imagealt: "Two machined aluminum rear spindles"
-featured: false
+featured: true
 import_order: 4
 technologies: ["Lathe","Mill","Shop Drawings","CAD"]
 ---

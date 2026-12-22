@@ -31,7 +31,7 @@ layout: default
       comparison and no `and`/`or`, which is why this is two filters.
     {%- endcomment -%}
     {% assign newest = site.projects | reverse %}
-    {% assign featured = newest | where_exp: "p", "p.featured == true" %}
+    {% assign featured = newest | where_exp: "p", "p.featured == true" | sort: "import_order" %}
     {% assign rest = newest | where_exp: "p", "p.featured != true" %}
     {% assign selected = featured | concat: rest | slice: 0, 3 %}
     {% for project in selected %}

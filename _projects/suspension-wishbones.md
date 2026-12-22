@@ -4,7 +4,7 @@ title: "Suspension Wishbones"
 description: "Design and analysis of compact double wishbone suspension components."
 image: /assets/images/wish1.webp
 imagealt: "Suspension CAD changes and upper knuckle assembly"
-featured: false
+featured: true
 import_order: 1
 technologies: ["ANSYS","CAD"]
 ---

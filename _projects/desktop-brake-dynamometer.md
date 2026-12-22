@@ -4,7 +4,7 @@ title: "Desktop Brake Dynamometer"
 description: "A compact dynamometer for measuring brake torque and testing motor controllers."
 image: /assets/images/dynophoto.png
 imagealt: "Desktop brake dynamometer assembly"
-featured: false
+featured: true
 import_order: 2
 technologies: ["Autodesk Inventor","Lathe","Mill"]
 ---
