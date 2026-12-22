@@ -11,9 +11,9 @@ permalink: /cv/
   <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
 </p>
 
-<iframe class="cv-preview" src="{{ '/assets/CV.pdf' | relative_url }}#view=FitH" title="Hamza Waseem CV PDF"></iframe>
+<img class="cv-preview" style="display: block; position: relative; left: 50%; transform: translateX(-50%); width: min(1100px, 96vw); max-width: none; height: auto;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
 
-<p class="cv-preview-note">If the preview does not display, use the links above to open or download the PDF.</p>
+
 
 
 ---
