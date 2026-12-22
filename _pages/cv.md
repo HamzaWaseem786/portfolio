@@ -11,8 +11,8 @@ permalink: /cv/
   <a href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
 </p>
 
-<div class="cv-preview-wrap" style="display: flex; justify-content: center; width: 100%;">
-<img class="cv-preview" style="display: block; width: min(100%, 54.09vh); width: min(100%, 54.09dvh); height: auto; max-height: 70vh; max-height: 70dvh; margin: 1rem 0;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
+<div class="cv-preview-wrap" style="display: block; width: 100%; text-align: center;">
+<img class="cv-preview" style="display: inline-block; float: none; width: min(100%, 57.955vh); width: min(100%, 57.955dvh); height: auto; max-height: 75vh; max-height: 75dvh; vertical-align: top; margin: 1rem 0;" src="{{ '/assets/cv-preview.png' | relative_url }}" alt="Preview of Hamza Waseem's CV" width="1530" height="1980">
 </div>
 
 
