@@ -11,7 +11,7 @@ technologies: ["ANSYS","CAD"]
 
 ## Overview
 
-Designed wishbones for a compact double wishbone suspension. The work considered suspension loads and stresses, shock selection and damping, and deformation of 6061 aluminum components in ANSYS.
+Designed wishbones for a compact double wishbone suspension. The work considered suspension loads and stresses, shock selection and damping, and deformation of 7075 aluminum components in ANSYS.
 
 ## Accomplishments
 

@@ -7,9 +7,9 @@ permalink: /cv/
 # Curriculum Vitae
 
 <p class="cv-actions">
-  <a href="{{ '/assets/CV2027.pdf' | relative_url }}" download="Hamza-Waseem-CV-2027.pdf">Download my CV</a>
+  <a href="{{ '/assets/images/Hamza_Waseem_CV_2027.pdf' | relative_url }}" download="Hamza-Waseem-CV-2027.pdf">Download my CV</a>
   <span aria-hidden="true"> · </span>
-  <a href="{{ '/assets/CV2027.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
+  <a href="{{ '/assets/images/Hamza_Waseem_CV_2027.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Open PDF in a new tab</a>
 </p>
 
 <div class="cv-preview-wrap" style="display: block; width: 100%; text-align: center;">
