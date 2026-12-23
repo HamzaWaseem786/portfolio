@@ -16,4 +16,3 @@ permalink: /cv/
 <img class="cv-preview" style="display: inline-block; float: none; width: 100%; max-width: 900px; height: auto; max-height: none; vertical-align: top; margin: 1rem 0;" src="{{ '/assets/cv-preview-2027.png' | relative_url }}" alt="Preview of Hamza Waseem's 2027 CV" width="1855" height="2400">
 </div>
 
-<details markdown="1">
